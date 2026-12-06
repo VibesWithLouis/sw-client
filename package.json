@@ -9,6 +9,8 @@
   "scripts": {
     "dev": "node scripts/dev-server.js",
     "build": "node scripts/build.js",
+    "dev:web": "vite --config vite.web.config.js",
+    "build:web": "vite build --config vite.web.config.js",
     "start": "electron .",
     "pack": "electron-builder --dir",
     "dist": "electron-builder ",
